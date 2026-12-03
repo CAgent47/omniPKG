@@ -1,5 +1,35 @@
 #!/bin/bash
 
+# shellcheck disable=SC1091
+source /etc/os-release
+
+case "$ID" in
+    ubuntu)
+        if [[ "$EUID" -eq 0 ]]; then
+            apt install -y jq
+        else
+            sudo apt install -y jq
+        fi;;
+    debian)
+        if [[ "$EUID" -eq 0 ]]; then
+            apt install -y jq
+        else
+            sudo apt install -y jq
+        fi;;
+    fedora)
+        if [[ "$EUID" -eq 0 ]]; then
+            dnf install -y jq
+        else
+            sudo dnf install -y jq
+        fi;;
+    arch)
+        if [[ "$EUID" -eq 0 ]]; then
+            pacman -S --noconfirm jq
+        else
+            sudo pacman -S --noconfirm jq
+        fi;;
+esac
+
 if command -v jq &> /dev/null; then
 
     JSON_FILE="core/prereqisite.json"
