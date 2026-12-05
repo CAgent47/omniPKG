@@ -76,7 +76,7 @@ for pm in $(jq -r 'keys[]' "$JSON_FILE"); do
 
     cmd=$(jq -r --arg pm "$pm" --arg mode "$MODE" '.[$pm][$mode].prereqisite' "$JSON_FILE")
 
-    echo ">>> $pm detect shod. Ejra: $cmd"
+    echo ">>> $pm detected: $cmd"
     bash -c "$cmd"
     break
 done
