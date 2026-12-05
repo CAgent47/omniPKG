@@ -13,7 +13,6 @@
 </div>
 
 ---
-**Version 2.5.9 comming...**
 
 # ⚠️ Prerequisites
 
@@ -35,7 +34,7 @@ Built for people who set up a new machine often and are tired of looking up inst
 
 ---
 
-## ✨ What's New in v2.5.5
+## ✨ What's New in v2.5.9
 
 - 👤 **Root/non-root aware command selection** — every package manager entry in `distroPKG.json` now carries two variants, `sudo` and `root`. A new `omnimodule.userMod()` helper checks `os.geteuid()` and picks the right one automatically, so the correct syntax is used whether you're running as a regular user or already as root.
 - 🗂️ **Config renamed & restructured** — the central config file is now `core/distroPKG.json`, read through the shared `omnimodule` (`loadJson`, `loopInDICT`, `userMod`) instead of separate ad-hoc scripts.
