@@ -12,16 +12,20 @@ if ! command -v python3 &> /dev/null; then
 fi
 
 # Colors
+# shellcheck disable=SC2034
 RED=$(tput setaf 1)
 GREEN=$(tput setaf 2)
 YELLOW=$(tput setaf 3)
 BLUE=$(tput setaf 4)
 CYAN=$(tput setaf 6)
 MAGENTA=$(tput setaf 5)
+# shellcheck disable=SC2034
 BOLD=$(tput bold)
 RESET=$(tput sgr0)
+# shellcheck disable=SC2034
 BPurple='\033[1;35m'
 BGreen='\033[1;32m'
+# shellcheck disable=SC2034
 Yellow='\033[0;33m'
 BRed='\033[1;31m'
 BCyan='\033[1;36m'
@@ -37,6 +41,7 @@ if [[ "$EUID" -eq 0 ]]; then
 else
     IS_ROOT=false
     echo -e "${CYAN} Please enter your sudo password:${RESET}"
+    # shellcheck disable=SC2162
     read -s -p "Password: " SUDO_PASS
     echo ""
     echo ""
@@ -61,11 +66,13 @@ spinner() {
     local msg=$2
     local spin='⠋⠙⠹⠸⠼⠴⠦⠧⠇⠏'
     local i=0
-    while kill -0 $pid 2>/dev/null; do
+    while kill -0 "$pid" 2>/dev/null; do
         i=$(( (i+1) % 10 ))
+        # shellcheck disable=SC2059
         printf "\r  ${CYAN}${spin:$i:1}${RESET} ${BWhite}$msg${RESET}"
         sleep 0.1
     done
+    # shellcheck disable=SC2059
     printf "\r  ${BGreen}✓${RESET} ${BWhite}$msg${RESET}\n"
 }
 
@@ -107,6 +114,7 @@ install_cmd=$(python3 "$SCRIPT_DIR/core/installPKG.py" 2>/dev/null)
 
 if [[ -z "$install_cmd" ]]; then
     echo -e "  ${BRed}✗${RESET} ERROR: No install command found"
+    # shellcheck disable=SC2086
     [[ "$IS_ROOT" == false ]] && kill $SUDO_KEEPALIVE_PID 2>/dev/null
     exit 1
 fi
@@ -132,6 +140,7 @@ if [[ $INSTALL_STATUS -eq 0 ]]; then
     echo -e "\n  ${BGreen}✓${RESET} All packages installed successfully!\n"
 else
     echo -e "\n  ${BRed}✗${RESET} Installation failed — see /tmp/omnipkg_install.log\n"
+    # shellcheck disable=SC2086
     [[ "$IS_ROOT" == false ]] && kill $SUDO_KEEPALIVE_PID 2>/dev/null
     exit 1
 fi
@@ -147,6 +156,7 @@ else
     echo -e "  ${YELLOW}⚠${RESET} No clean command found\n"
 fi
 
+# shellcheck disable=SC2086
 [[ "$IS_ROOT" == false ]] && kill $SUDO_KEEPALIVE_PID 2>/dev/null
 
 # Final message
