@@ -82,7 +82,7 @@ echo -e "${CYAN}║${RESET}  ${BWhite} ╚═════╝ ╚═╝     ╚�
 echo -e "${CYAN}║${RESET}                                                                      "
 echo -e "${CYAN}╠══════════════════════════════════════════════════════════════╣${RESET}"
 echo -e "${CYAN}║${RESET}  ${GREEN}🌟 Universal Package Bootstrapper${RESET}                   "
-echo -e "${CYAN}║${RESET}  ${YELLOW}📌 ${CYAN}v2.5.1${RESET}                                             "
+echo -e "${CYAN}║${RESET}  ${YELLOW}📌 ${CYAN}v2.5.9${RESET}                                             "
 echo -e "${CYAN}╠══════════════════════════════════════════════════════════════╣${RESET}"
 echo -e "${CYAN}║${RESET}  ${BLUE}🐧  Author   :${RESET} CAgent_47                              "
 echo -e "${CYAN}║${RESET}  ${BLUE}📦  License  :${RESET} MIT                                   "
@@ -158,6 +158,6 @@ echo -e "${MAGENTA}╚═══════════════════�
 
 echo ""
 echo -e "${BCyan}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${RESET}"
-echo -e "${BGreen}    OmniPKG ${CYAN}v2.5.1${BGreen} - Made by CAgent_47${RESET}"
+echo -e "${BGreen}    OmniPKG ${CYAN}v2.5.9${BGreen} - Made by CAgent_47${RESET}"
 echo -e "${BCyan}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${RESET}"
 echo ""
