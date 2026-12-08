@@ -1,3 +1,0 @@
-services:
-  omnipkg:
-    build: ./docker-img
