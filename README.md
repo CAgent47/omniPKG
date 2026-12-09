@@ -46,7 +46,7 @@ Built for people who set up a new machine often and are tired of looking up inst
 - 🧹 **Automatic post-install cleanup** — orphaned packages and caches removed automatically per package manager.
 - 📦 **Automatic Install Prereqisites (git, curl, python3)**
 
-> UI polish and this document were put together with AI assistance. Core architecture, the package-manager logic, and the Docker automation modules were designed and implemented by the author.
+> TUI polish and this document were put together with AI assistance. Core architecture, the package-manager logic, and the Docker automation modules were designed and implemented by the author.
 
 ---
 
