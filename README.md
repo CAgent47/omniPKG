@@ -20,7 +20,6 @@
 - 🐚 **Bash — Required to execute the main script. OR ZSH** 
 - 📦 **A supported package manager — Must be installed and available on your system.**
 - 🔑 **Root access or "sudo" privileges — Required for privileged package management operations.**
-- 🗂️ **jq for read json file (install prereqisite) `sudo apt install -y jq`**
 - :octocat: **Git For Clone Project.**
 
 **Note: omniPKG does not install Python automatically. Make sure Python 3 is installed before running the script.**
