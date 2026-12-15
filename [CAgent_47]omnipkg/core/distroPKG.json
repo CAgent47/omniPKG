@@ -26,12 +26,12 @@
     "pacman": {
         "sudo": {
             "update": "sudo pacman -Syu --noconfirm",
-            "install": "sudo pacman -S --noconfirm openssh dos2unix ipython libnotify unrar wget python-pip lolcat fortune cowsay btop",
+            "install": "sudo pacman -S --noconfirm openssh dos2unix ipython libnotify unrar wget python-pip lolcat cowsay btop",
             "clean": "sudo pacman -Rns $(pacman -Qdtq) --noconfirm 2>/dev/null || true && sudo pacman -Scc --noconfirm"
         },
         "root": {
             "update": "pacman -Syu --noconfirm",
-            "install": "pacman -S --noconfirm openssh dos2unix ipython libnotify unrar wget python-pip lolcat fortune cowsay btop",
+            "install": "pacman -S --noconfirm openssh dos2unix ipython libnotify unrar wget python-pip lolcat cowsay btop",
             "clean": "pacman -Rns $(pacman -Qdtq) --noconfirm 2>/dev/null || true && pacman -Scc --noconfirm"
         }
     },
