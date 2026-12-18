@@ -2,7 +2,7 @@
 
 # 🐧 OmniPKG — Universal Package Bootstrapper
 
-**V2.6.0 Is Comming...**
+**v2.6.0 is comming...**
 
 Trying to eliminate requirements
 
