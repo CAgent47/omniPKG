@@ -26,12 +26,12 @@
     "pacman": {
         "sudo": {
             "update": "sudo pacman -Syu --noconfirm",
-            "install": "sudo pacman -S --noconfirm openssh tmux dos2unix ipython libnotify unrar wget python-pip lolcat cowsay fastfetch kate firefox spyder btop",
+            "install": "sudo pacman -S --noconfirm openssh tmux base-devel dos2unix ipython libnotify unrar wget python-pip lolcat cowsay fastfetch kate firefox spyder btop",
             "clean": "sudo pacman -Rns $(pacman -Qdtq) --noconfirm 2>/dev/null || true && sudo pacman -Scc --noconfirm"
         },
         "root": {
             "update": "pacman -Syu --noconfirm",
-            "install": "pacman -S --noconfirm openssh tmux dos2unix ipython libnotify unrar wget python-pip lolcat cowsay kate fastfetch firefox spyder btop",
+            "install": "pacman -S --noconfirm openssh tmux dos2unix base-devel ipython libnotify unrar wget python-pip lolcat cowsay kate fastfetch firefox spyder btop",
             "clean": "pacman -Rns $(pacman -Qdtq) --noconfirm 2>/dev/null || true && pacman -Scc --noconfirm"
         }
     },
